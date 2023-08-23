@@ -27,6 +27,10 @@
 
 `git test` is used to run a user-provided command on a given set of commits.
 
+Here’s a demo of formatting the commits in a stack (skip to 0:35 to see just the demonstration of `git test fix`):
+
+https://user-images.githubusercontent.com/454057/219904589-79657aed-9356-4f87-a0e4-bdcfbe691621.mov
+
 ## Usage
 
 In its most basic form, run `git test run --exec '<command>'`. This will execute `<command>` on each commit in your current commit stack and display a summary of the results.
