@@ -1,4 +1,8 @@
 <!--ts-->
+   * [Description](#description)
+   * [Usage](#usage)
+
+<!-- Added by: runner, at: (timestamp removed) -->
 
 <!--te-->
 
