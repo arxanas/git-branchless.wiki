@@ -24,6 +24,7 @@
     * Verification:
       * [<code>git&nbsp;test</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-test)
       * [<code>git&nbsp;query</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-query)
+      * [<code>git&nbsp;branchless&nbsp;difftool</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-branchless-difftool)
     * Collaboration:
       * [<code>git&nbsp;sync</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-sync)
       * [<code>git&nbsp;submit</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-submit)
