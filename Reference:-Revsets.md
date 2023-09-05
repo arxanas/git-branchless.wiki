@@ -16,7 +16,7 @@ See [Revset recipes](https://github.com/arxanas/git-branchless/discussions/496) 
 
 ## Grammar
 
-The latest grammar is [in grammar.lalrpop](https://github.com/arxanas/git-branchless/blob/master/git-branchless/src/revset/grammar.lalrpop).
+The latest grammar is [in grammar.lalrpop](https://github.com/arxanas/git-branchless/blob/master/git-branchless-revset/src/grammar.lalrpop).
 
 Names are resolved using the same logic as `git rev-parse`. Additionally, `.` is a synonym for `HEAD`.
 
