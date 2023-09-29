@@ -35,17 +35,12 @@ If you would prefer to install the latest development version, you can instead r
 ```
 $ cd my/git/repo
 $ git branchless init
-Installing hook: post-commit
-Installing hook: post-rewrite
-Installing hook: post-checkout
-Installing alias (non-global): git smartlog
-Installing alias (non-global): git sl
-Installing alias (non-global): git hide
-Installing alias (non-global): git unhide
-Installing alias (non-global): git prev
-Installing alias (non-global): git next
-Installing alias (non-global): git restack
-Installing alias (non-global): git undo
+Created config file at /Users/dkelkhoff/git/coldtrack/Infoplus-Scripts/.git/branchless/config
+Auto-detected your main branch as: main
+If this is incorrect, run: git branchless init --main-branch <branch>
+Installing hooks: post-applypatch, post-checkout, post-commit, post-merge, post-rewrite, pre-auto-gc, reference-transaction
+Successfully installed git-branchless.
+To uninstall, run: git branchless init --uninstall
 ```
 
 **Confirm installation**: `git-branchless` should now be set up for your repository. To confirm that it works, run `git sl`. It should produce output like this:
