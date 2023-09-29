@@ -1,8 +1,5 @@
 <!--ts-->
-   * [Description](#description)
-   * [Usage](#usage)
-   * [What can't git undo do?](#what-cant-git-undo-do)
-   * [Undo reference table](#undo-reference-table)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

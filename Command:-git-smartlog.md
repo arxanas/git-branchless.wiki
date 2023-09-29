@@ -1,11 +1,5 @@
 <!--ts-->
-   * [Description](#description)
-   * [Usage](#usage)
-   * [Public commits](#public-commits)
-   * [Branchless commits](#branchless-commits)
-   * [Custom queries](#custom-queries)
-   * [Default revset](#default-revset)
-   * [Which commits are visible?](#which-commits-are-visible)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

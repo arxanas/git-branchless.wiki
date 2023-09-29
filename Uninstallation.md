@@ -1,7 +1,5 @@
 <!--ts-->
-   * [Uninstall from repository](#uninstall-from-repository)
-   * [Uninstall manually from repository](#uninstall-manually-from-repository)
-   * [Uninstall from system](#uninstall-from-system)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

@@ -1,9 +1,5 @@
 <!--ts-->
-   * [Description](#description)
-   * [Demo](#demo)
-   * [Usage](#usage)
-   * [Fetching remote references](#fetching-remote-references)
-   * [Resolving merge conflicts](#resolving-merge-conflicts)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

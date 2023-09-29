@@ -1,8 +1,5 @@
 <!--ts-->
-   * [Description](#description)
-   * [Usage](#usage)
-   * [Example](#example)
-      * [Using git reword to simplify squashing of branches](#using-git-reword-to-simplify-squashing-of-branches)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

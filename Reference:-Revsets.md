@@ -1,10 +1,5 @@
 <!--ts-->
-   * [Recipes](#recipes)
-   * [Grammar](#grammar)
-   * [Built-in functions](#built-in-functions)
-   * [Operators](#operators)
-   * [Patterns](#patterns)
-   * [Aliases](#aliases)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 
