@@ -111,8 +111,8 @@ Just as with `git test run` without the `--search` option, test results and exit
 
 Note that even interactive results are cached. These will be marked with an `interactive` tag in summary output.
 
-If the results of testing a certain commits was wrong, you can clear the cache for one or multiple commits with `git test clean`.
+If the result of testing a certain commit was wrong, you can clear the cache for it with `git test clean`.
 
 ### Searching in parallel
 
-You can run the search with the `--jobs` option to speculatively test multiple commits at once as part of the search. Note that you may not gain
+You can run the search with the `--jobs` option to speculatively test multiple commits at once as part of the search. Note that you may not gain performance if the command is CPU-bound rather than IO-bound.
