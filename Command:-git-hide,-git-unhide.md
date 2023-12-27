@@ -1,5 +1,9 @@
 <!--ts-->
-
+   * [Description](#description)
+   * [Usage](#usage)
+      * [Hiding commits](#hiding-commits)
+      * [Unhiding commits](#unhiding-commits)
+   * [Abandoned children](#abandoned-children)
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

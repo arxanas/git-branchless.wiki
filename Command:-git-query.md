@@ -1,5 +1,9 @@
 <!--ts-->
-
+   * [Description](#description)
+   * [Usage](#usage)
+   * [Querying commits](#querying-commits)
+   * [Use in scripts](#use-in-scripts)
+   * [Querying branches](#querying-branches)
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

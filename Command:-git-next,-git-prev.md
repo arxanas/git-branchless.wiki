@@ -1,5 +1,11 @@
 <!--ts-->
-
+   * [Description](#description)
+   * [Usage](#usage)
+   * [Specifying the commit](#specifying-the-commit)
+      * [Moving by a number of commits](#moving-by-a-number-of-commits)
+      * [Moving to the top or bottom of the stack](#moving-to-the-top-or-bottom-of-the-stack)
+      * [Moving by branches](#moving-by-branches)
+   * [Amending a commit](#amending-a-commit)
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

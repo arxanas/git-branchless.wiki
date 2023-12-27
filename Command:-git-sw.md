@@ -1,5 +1,7 @@
 <!--ts-->
-
+   * [Description](#description)
+   * [Usage](#usage)
+      * [Seeding with a search term](#seeding-with-a-search-term)
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

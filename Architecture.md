@@ -7,7 +7,13 @@ Crate documentation: [![docs.rs badge](https://docs.rs/git-branchless/badge.svg)
 This page is intended for `git-branchless` developers or curious users. The main concepts are implemented in [`branchless::core`](https://github.com/arxanas/git-branchless/tree/master/src/core).
 
 <!--ts-->
-
+   * [Event log](#event-log)
+      * [Undo implementation](#undo-implementation)
+      * [Checkpoints](#checkpoints)
+      * [Comparison with the reflog](#comparison-with-the-reflog)
+      * [Related work](#related-work)
+   * [Commit evolution](#commit-evolution)
+   * [Segmented changelog](#segmented-changelog)
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

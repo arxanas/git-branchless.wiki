@@ -1,5 +1,11 @@
 <!--ts-->
-
+   * [Prerequisites](#prerequisites)
+   * [Installation](#installation)
+   * [Next steps](#next-steps)
+   * [Troubleshooting](#troubleshooting)
+      * [error: failed to select a requirement libgit2-sys = "..."](#error-failed-to-select-a-requirement-libgit2-sys--)
+      * [git: 'branchless' is not a git command](#git-branchless-is-not-a-git-command)
+      * [dyld: missing symbol called](#dyld-missing-symbol-called)
 
 <!-- Added by: runner, at: (timestamp removed) -->
 
