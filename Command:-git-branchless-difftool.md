@@ -29,5 +29,5 @@ Example configuration for your `.gitconfig`:
 Then you can invoke it instead of `git diff` via a command like this (you may want to create a more usable alias for yourself):
 
 ```sh
-$ git difftool --tool 'scm-diff-editor' --dir-diff HEAD~
+$ git difftool --tool 'branchless' --dir-diff HEAD~
 ```
