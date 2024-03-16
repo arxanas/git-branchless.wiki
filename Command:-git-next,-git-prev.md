@@ -165,7 +165,7 @@ branchless: processing checkout
 
 ### Moving by branches
 
-If you there are branches in your stack, you can move to the next or previous branch instead, by using the `-b`/`--branch` option:
+If there are branches in your stack, you can move to the next or previous branch instead, by using the `-b`/`--branch` option:
 
 ```
 $ git sl
