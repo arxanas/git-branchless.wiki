@@ -94,7 +94,7 @@ You can also pass `-v`/`-vv` directly to `git test run` to show the output immed
 
 It can be difficult to apply formatter or linter changes by hand (with e.g. `git rebase --exec`) because it necessarily rebases the descendants of fixed commits. This oftentimes causes merge conflicts that are about to be resolved by formatting or linting the next commit. (As a workaround, some people try fixing the commits in *reverse* topological order to minimize the chances of merge conflicts.)
 
-`git test fix` never produces merge conflicts because it fixes each commit in isolation by replacing its the tree OID directly, and leaves descendant commits otherwise unchanged. (You can do the same thing by hand by [calling `git amend` with the `--reparent` option](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend#forcibly-amending-without-changing-children).)
+`git test fix` never produces merge conflicts because it fixes each commit in isolation by replacing its tree OID directly, and leaves descendant commits otherwise unchanged. (You can do the same thing by hand by [calling `git amend` with the `--reparent` option](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend#forcibly-amending-without-changing-children).)
 
 ### Fixing in parallel
 
