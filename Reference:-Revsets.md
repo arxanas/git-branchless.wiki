@@ -49,10 +49,10 @@ The following functions are defined:
 - `paths.changed(text-pattern)`: all commits with a changed file path matching the specified pattern.
 - `author.name(text-pattern)`: all commits whose author name matches the specified pattern.
 - `author.email(text-pattern)`: all commits whose author email matches the specified pattern.
-- `author.date(date-pattern)`: all commits whose author email matches the specified pattern.
+- `author.date(date-pattern)`: all commits whose author date matches the specified pattern.
 - `committer.name(text-pattern)`: all commits whose committer name matches the specified pattern.
 - `committer.email(text-pattern)`: all commits whose committer email matches the specified pattern.
-- `committer.date(date-pattern)`: all commits whose committer email matches the specified pattern.
+- `committer.date(date-pattern)`: all commits whose committer date matches the specified pattern.
 - `exactly(x, n)`: all commits in `x`, but only if `x` contains exactly `n` commits. *(Available since v0.5.0.)*
 - `current(x)`: the current version of all commits in `x`. *(Available since v0.6.0.)*
   - Commits in `x` that have been rewritten (for example, by being moved, reworded, amended, restacked, etc) will be resolved to their current version. Commits in `x` that have *not* been rewritten will be included as is.
