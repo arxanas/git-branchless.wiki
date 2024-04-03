@@ -28,7 +28,7 @@
 Otherwise, install `git-branchless` with Cargo:
 
 ```
-$ cargo install git-branchless
+$ cargo install --locked git-branchless
 ```
 
 If you would prefer to install the latest development version, you can instead run `cargo install --git https://github.com/arxanas/git-branchless git-branchless`. For more information on using development versions of `git-branchless`, see [the Runbook](https://github.com/arxanas/git-branchless/wiki/Runbook#manual-testing).
