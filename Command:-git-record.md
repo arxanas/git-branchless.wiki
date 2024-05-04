@@ -1,10 +1,5 @@
 <!--ts-->
-   * [Description](#description)
-   * [Usage](#usage)
-   * [Interactively selecting changes to commit](#interactively-selecting-changes-to-commit)
-   * [Committing to a new branch](#committing-to-a-new-branch)
-   * [Committing to a new commit stack with no associated branch](#committing-to-a-new-commit-stack-with-no-associated-branch)
-   * [Inserting the new commit into the current commit stack](#inserting-the-new-commit-into-the-current-commit-stack)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

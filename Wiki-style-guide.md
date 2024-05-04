@@ -1,13 +1,7 @@
 Good documentation is a first-class goal for `git-branchless`! Be sure to adhere to the style guide when making changes to Wiki content.
 
 <!--ts-->
-   * [Grammatical person](#grammatical-person)
-   * [Grammatical voice](#grammatical-voice)
-   * [Foreign language friendliness](#foreign-language-friendliness)
-   * [Tables of contents](#tables-of-contents)
-   * [Headings](#headings)
-   * [Hyperlinks](#hyperlinks)
-   * [Code formatting](#code-formatting)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 
@@ -48,13 +42,7 @@ For articles with headings, insert the HTML comment `ts` followed by `te` to ins
 
 ```
 <!--ts-->
-   * [Grammatical person](#grammatical-person)
-   * [Grammatical voice](#grammatical-voice)
-   * [Foreign language friendliness](#foreign-language-friendliness)
-   * [Tables of contents](#tables-of-contents)
-   * [Headings](#headings)
-   * [Hyperlinks](#hyperlinks)
-   * [Code formatting](#code-formatting)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

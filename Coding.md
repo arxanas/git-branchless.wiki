@@ -1,15 +1,5 @@
 <!--ts-->
-   * [Printing messages and progress reporting](#printing-messages-and-progress-reporting)
-   * [Logging](#logging)
-   * [Error-handling](#error-handling)
-      * [Span traces](#span-traces)
-         * [Example span trace](#example-span-trace)
-         * [Adding functions to the span trace](#adding-functions-to-the-span-trace)
-         * [Including parameter values in the span trace](#including-parameter-values-in-the-span-trace)
-      * [vs. anyhow](#vs-anyhow)
-      * [vs. Result](#vs-result)
-   * [Compile times](#compile-times)
-   * [The git module](#the-git-module)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

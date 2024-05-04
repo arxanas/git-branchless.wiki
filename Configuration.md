@@ -1,23 +1,5 @@
 <!--ts-->
-   * [How to configure](#how-to-configure)
-   * [Core](#core)
-      * [branchless.core.mainBranch](#branchlesscoremainbranch)
-   * [Revsets](#revsets)
-      * [branchless.revsets.alias.&lt;key&gt;](#branchlessrevsetsaliaskey)
-   * [Smartlog](#smartlog)
-      * [branchless.smartlog.defaultRevset](#branchlesssmartlogdefaultrevset)
-      * [branchless.commitMetadata.branches](#branchlesscommitmetadatabranches)
-      * [branchless.commitMetadata.differentialRevision](#branchlesscommitmetadatadifferentialrevision)
-      * [branchless.commitMetadata.relativeTime](#branchlesscommitmetadatarelativetime)
-   * [Restack](#restack)
-      * [branchless.restack.preserveTimestamps](#branchlessrestackpreservetimestamps)
-      * [branchless.restack.warnAbandoned](#branchlessrestackwarnabandoned)
-   * [Next](#next)
-      * [branchless.next.interactive](#branchlessnextinteractive)
-   * [Undo](#undo)
-      * [branchless.undo.createSnapshots](#branchlessundocreatesnapshots)
-   * [Navigation](#navigation)
-      * [branchless.navigation.autoSwitchBranches](#branchlessnavigationautoswitchbranches)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

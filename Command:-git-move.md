@@ -1,12 +1,5 @@
 <!--ts-->
-   * [Description](#description)
-   * [Usage](#usage)
-   * [Moving branches](#moving-branches)
-   * [Moving only some commits](#moving-only-some-commits)
-   * [Inserting commits](#inserting-commits)
-   * [Default options](#default-options)
-   * [Cycles](#cycles)
-   * [Resolving merge conflicts](#resolving-merge-conflicts)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

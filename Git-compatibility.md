@@ -1,11 +1,5 @@
 <!--ts-->
-   * [Compatible Git versions](#compatible-git-versions)
-   * [Upgrading your version of Git](#upgrading-your-version-of-git)
-      * [Windows (Git for Windows)](#windows-git-for-windows)
-      * [Windows (Windows Subsystem for Linux)](#windows-windows-subsystem-for-linux)
-      * [macOS (Built-in Git)](#macos-built-in-git)
-      * [macOS (Homebrew)](#macos-homebrew)
-      * [Linux (Debian derivatives, including Ubuntu)](#linux-debian-derivatives-including-ubuntu)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 

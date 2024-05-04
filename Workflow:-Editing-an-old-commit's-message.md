@@ -1,9 +1,5 @@
 <!--ts-->
-   * [Description](#description)
-   * [Setting the default editor](#setting-the-default-editor)
-   * [Approaches](#approaches)
-      * [Updating a single commit message](#updating-a-single-commit-message)
-      * [Updating multiple commit messages](#updating-multiple-commit-messages)
+
 
 <!-- Added by: runner, at: (timestamp removed) -->
 
