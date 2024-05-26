@@ -36,10 +36,12 @@ The following functions are defined:
 - `children(x)`: all commits which are an immediate child of a commit in `x`.
 - `roots(x)`: all commits in `x` which have no immediate ancestors also in `x`.
 - `heads(x)`: all commits in `x` which have no immediate descendants also in `x`.
+- `merges()`: all merge commits. *(Available since v0.9.0)*
 - `main()`: the main branch commit. *(Available since v0.6.0.)*
 - `public()`: all public commits, which is to say, all commits on the main branch. This is the same as `ancestors(main())`. *(Available since v0.6.0.)*
 - `draft()`: all [draft commits](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#public-commits).
 - `stack([x])`: all draft commits in the [commit stack](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-stacks) containing `x`.  Without arguments, refers to the current commit stack (i.e. the one containing `HEAD`).
+- `branches([text-pattern])`: all commits with branches pointing to them. If a pattern is provided, the result is restricted to commits whose branches match that pattern. *(Available since v0.9.0.)*
 - `message(text-pattern)`: all commits whose messages match the specified pattern.
 - `paths.changed(text-pattern)`: all commits with a changed file path matching the specified pattern.
 - `author.name(text-pattern)`: all commits whose author name matches the specified pattern.
