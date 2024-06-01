@@ -26,7 +26,7 @@ inputs and use the included overlay to add git-branchless to their profile.
       system = "x86_64-linux";
       pkgs = import nixpkgs {
         inherit system;
-        overlays = [ git-branchless.overlay ];
+        overlays = [ git-branchless.overlays.default ];
       };
     in {
       # flake outputs ...
