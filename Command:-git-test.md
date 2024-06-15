@@ -68,6 +68,13 @@ To show the results of previous test runs, run `git test show -c/-x <command> <r
 
 You can also pass `-v`/`-vv` directly to `git test run` to show the output immediately after running.
 
+### Environment variables
+
+The following environment variables are set when executing the provided command:
+
+- `BRANCHLESS_TEST_COMMIT`: The hash of the commit being tested. Currently, this is always equivalent to `HEAD`.
+- `BRANCHLESS_TEST_COMMAND`: The command being executed.
+
 ## Fixing formatting and linting issues
 
 *Available since v0.7.0.*
