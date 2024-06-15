@@ -70,7 +70,7 @@ You can also pass `-v`/`-vv` directly to `git test run` to show the output immed
 
 ### Environment variables
 
-The following environment variables are set when executing the provided command:
+When executing the provided command, all environment variables are inherited from the calling process, and the following environment variables are additionally set:
 
 - `BRANCHLESS_TEST_COMMIT`: The hash of the commit being tested. Currently, this is always equivalent to `HEAD`.
 - `BRANCHLESS_TEST_COMMAND`: The command being executed.
