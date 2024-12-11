@@ -17,7 +17,7 @@ To update your local work on top of the remote main branch, see [`git sync`](htt
 
 ## Usage
 
-When run with no arguments, `git submit` will force-push all branches in your current commit stack which already exist on the remote. This is meant as a shorthand to update your entire commit stack at once, useful if you've made changes to a commit earlier in the stack or if you've rebased your stack recently.
+When run with no arguments, `git submit` will force-push all branches in your current [commit stack](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-stacks) which already exist on the remote. This is meant as a shorthand to update your entire commit stack at once, useful if you've made changes to a commit earlier in the stack or if you've rebased your stack recently.
 
 Note that force-pushing branches will overwrite public history. This is generally only recommended for branches which are under review, which no one else is using; people using your branch would have merge conflicts if they tried to pull it.
 
