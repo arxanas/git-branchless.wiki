@@ -21,6 +21,7 @@
       * [<code>git&nbsp;move</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-move)
       * [<code>git&nbsp;restack</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-restack)
       * [<code>git&nbsp;hide/unhide</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide)
+      * [<code>git&nbsp;split</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-split)
     * Verification:
       * [<code>git&nbsp;test</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-test)
       * [<code>git&nbsp;query</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-query)
