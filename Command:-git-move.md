@@ -176,6 +176,12 @@ You can pass `-x`/`--exact` multiple times to move multiple commits, or you can 
 
 To insert a commit in between other commits, you can use the `-I`/`--insert` flag. See [Insert a commit in a stack](https://github.com/arxanas/git-branchless/discussions/478) for details.
 
+## Combining commits
+
+*Available since v0.8.0.*
+
+To combine commits, you can use the `-F`/`--fixup` flag. This will combine all of the "target" commits (those specified by `--source`, `--base` or `--exact`) into the destination commit, similar to the `fixup` command in git's interactive rebases.
+
 ## Default options
 
 If the `--dest` option is not set, then it defaults to `--dest HEAD`. This is to aid the common case of moving another set of commits on top of this one:
