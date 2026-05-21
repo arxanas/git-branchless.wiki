@@ -47,3 +47,13 @@ Oftentimes, you may want to start a new line of development without modifying th
 Sometimes, you may want to go back to a previous location in the commit stack and add a new commit. To do so, you can run `git sw <previous commit>` (or `git prev`, etc.), then run `git record` with the `-I`/`--insert` option. All child commits in the stack will be moved on top of the newly-created commit.
 
 To insert a commit before other commits after it's already been made, see [Insert a commit in a stack](https://github.com/arxanas/git-branchless/discussions/478).
+
+## Handling new, untracked files
+
+When you create new files in a repo, you often want to commit them, but – by default – git skips these files unless you `git add` them explicitly. To automatically detect and act on such new files, you can run `git record` with the `--untracked` option, along with one of these values:
+- `disable` (default): do nothing; don't look for untracked files
+- `skip`: new files are not added, and will remain skipped in subsequent invocations
+- `add`: new files are automatically added to the commit
+- `prompt`: prompt for what to do with each new file
+
+To avoid using the `--untracked` option every time, the default behavior can be configured via the `branchless.record.untrackedFiles` setting. It accepts any of the above values.
