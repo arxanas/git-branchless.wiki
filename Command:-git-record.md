@@ -50,6 +50,8 @@ To insert a commit before other commits after it's already been made, see [Inser
 
 ## Handling new, untracked files
 
+*Available since v0.11.0.*
+
 When you create new files in a repo, you often want to commit them, but – by default – git skips these files unless you `git add` them explicitly. To automatically detect and act on such new files, you can run `git record` with the `--untracked` option, along with one of these values:
 - `disable` (default): do nothing; don't look for untracked files
 - `skip`: new files are not added, and will remain skipped in subsequent invocations
