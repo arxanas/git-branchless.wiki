@@ -89,3 +89,9 @@ Occasionally, you would like to make a change to a commit without rebasing the c
 Note that this will cause the children commits to appear to "undo" all of the amended changes. You may want to follow up by manually editing the children commits.
 
 See also [`git test fix`](https://github.com/arxanas/git-branchless/wiki/Command:-git-test) to automatically run commands like formatters and linters on a set of commits without risking merge conflicts.
+
+## Handling new, untracked files
+
+*Will be available in v0.11.0.*
+
+`git amend` can detect and act on recently created, untracked files. See the documentation for [`git record`](https://github.com/arxanas/git-branchless/wiki/Command:-git-record#handling-new-untracked-files) for how to do so.
