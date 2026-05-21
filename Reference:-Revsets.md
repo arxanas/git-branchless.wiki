@@ -65,6 +65,8 @@ The following unary operations are defined:
   - `::x` is also accepted to be familiar for Mercurial users.
 - `x:`: same as `descendants(x)`.
   - `x::` is also accepted to be familiar for Mercurial users.
+- `x!`: same as `exactly(children(x), 1)`, or "only child".
+  - This can be repeated: `!!` means "only child of only child", etc.
 
 The following binary operations are defined:
 
