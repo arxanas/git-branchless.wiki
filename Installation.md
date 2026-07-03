@@ -14,9 +14,6 @@
 
 **Step 1 of 3**. You can install 'git-branchless` via many package managers:
 
-> [!CAUTION]
-> The Windows build appears to trigger a bug in Git for Windows (see [#370 Running under PowerShell fails to invoke `git` in hooks](https://github.com/arxanas/git-branchless/issues/370)). It's recommended to use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) instead.
-
 [![Packaging status](https://repology.org/badge/vertical-allrepos/git-branchless.svg)](https://repology.org/project/git-branchless/versions)
 
 Otherwise, install `git-branchless` with Cargo:
